@@ -1,1 +1,31 @@
-...
+# 📆 13-05-2023
+
+## Sprintplanning
+
+Vandaag hebben Sammy, Sascha en ik de instructies van de leertaak doorgenomen en het besproken wat wij in het ontwerp willen hebben aan het einde van de sprint. 
+
+Qua code-base werken alleen Sammy en ik samen. Hierbij hebben wij een projectboard aangemaakt en hier genoteerd wat er gedaan moet worden met de bijbehorende deadlines en labels. Wij hebben afgesproken dat wij in dit projectboard (comments) regelmatig updates geven van wat je aan het doen bent zodat de ander up-to-date is van wat diegene mee bezig is, zo kan je ook gelijk vermelden of hetgeen waar je mee bezig bent wel/niet lukt (volgens planning) en of je hierbij hulp nodig hebt. 
+Dit doen wij op dinsdag en donderdag (of eventueel in de avonden) via teams en op maandag, woensdag en vrijdag bespreken wij dit op school (standup). 
+
+* Link: [Projectboard](https://github.com/users/SamaraFellaDina/projects/9/views/1) 
+
+
+***
+
+### Planning / to-do list
+
+- [ ] Week 1: 
+   * **Zainab**: een carrousel op de homepagina van de recentste artikelen
+   * **Sammy**: een responsive hamburger menu
+
+- [ ] Week 2: 
+   * **Zainab**: een detailpagina waarbij je het artikel kan lezen
+   * **Sammy**: een carrousel op de homepagina van de recentste artikelen / donatie interactie maken
+
+- [ ] Week 3: 
+   * **Zainab**: share post-button enhancen met `CSS` en `JavaScript`
+   * **Sammy**: een carrousel op de homepagina van de recentste artikelen / donatie interactie maken
+
+
+
+
