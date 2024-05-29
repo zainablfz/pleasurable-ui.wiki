@@ -65,3 +65,13 @@ header {
   * Wat er gecontroleerd moet worden
   * De mensen taggen die naar de request moeten kijken
 * Als je aan bepaalde issues hebt gewerkt in deze request, zet deze dan neer met een `fix`, zodat deze meteen wordt afgevinkt in het project board
+
+***
+
+## Detailpagina
+
+
+## Share POST-button
+
+
+
