@@ -28,4 +28,13 @@ Dit doen wij op dinsdag en donderdag (of eventueel in de avonden) via teams en o
 
 
 
+***
 
+
+
+### Bronnen 
+
+* [About Githhub Projects, quickstart en best practices](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+* [Using branches](https://www.atlassian.com/git/tutorials/using-branches)
+* [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+* [Feature Branch: A Quick Walk Through Git Workflow](https://blog.mergify.com/feature-branch-a-quick-walk-through-git-workflow/)
