@@ -20,11 +20,11 @@ Dit doen wij op dinsdag en donderdag (of eventueel in de avonden) via teams en o
 
 - [ ] Week 2: 
    * **Zainab**: een detailpagina waarbij je het artikel kan lezen
-   * **Sammy**: een carrousel op de homepagina van de recentste artikelen / donatie interactie maken
+   * **Sammy**: een carrousel op de homepagina van de recentste artikelen 
 
 - [ ] Week 3: 
    * **Zainab**: share post-button enhancen met `CSS` en `JavaScript`
-   * **Sammy**: een carrousel op de homepagina van de recentste artikelen / donatie interactie maken
+   * **Sammy**: een carrousel op de homepagina van de recentste artikelen 
 
 
 
