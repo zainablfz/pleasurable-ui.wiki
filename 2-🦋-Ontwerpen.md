@@ -1,3 +1,11 @@
+## Sitemap & UML Diagram
+
+<img width="566" alt="Scherm­afbeelding 2024-05-29 om 22 15 20" src="https://github.com/zainablfz/pleasurable-ui/assets/144009548/e15796a3-e0af-4df8-bbaa-b24bd684cd3c">
+
+
+
+
+
 We hebben een ontwerp gemaakt met de nieuwe interacties die op de website komen. 
 
 ## Homepagina
