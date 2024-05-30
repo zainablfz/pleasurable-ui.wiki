@@ -12,7 +12,7 @@ Ik heb vandaag een performance test uitgevoerd op mijn pagina via Lighthouse, di
 
 # Sprint review
 
-# Wat gaan wij presenteren?
+## Wat gaan wij presenteren?
 Wij willen de content van de homepagina en de detailpagina presenteren. De presentatie wordt online gehouden. Dit betekent dat Sammy eerst de homepagina en de gemaakte interacties gaat presenteren waar zij aan gewerkt heeft, daarna deelt Zainab haar scherm en vertelt haar verhaal over de detailpagina en de interactie. 
 
 ## Wat hebben we gemaakt?
