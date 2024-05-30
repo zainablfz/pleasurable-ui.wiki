@@ -70,25 +70,30 @@ header {
 
 # Detailpagina
 
-## Responsive Images
+## Responsive Images, Lazy Loading & onerror
+
+In de HTML heb ik voor de performance aan de images gewerkt. Hierbij heb ik een `picture` element aan toegevoegd, `source srcset`, lazy loading en een `onerror`
 
 ``` HTML
-      <picture>
-        <img
-          src="<%-article.jetpack_featured_media_url%>"
-          alt="artikel afbeelding"
-          width="<%=article.yoast_head_json.og_image[0].width%>"
-          height="<%=article.yoast_head_json.og_image[0].height%>"
-        />
-      </picture>
+
+                <picture>
+                    <!-- Gebruik de .avif, als je dit type kent -->
+                    <source srcset="<%-article.jetpack_featured_media_url%>?format=avif" type="image/avif">
+                    <!-- Gebruik de .webp, als je dat type kent -->
+                    <source srcset="<%-article.jetpack_featured_media_url%>?format=webp" type="image/webp">
+                    <!-- En als je beide niet kent, of geen idee hebt wat <source> betekent, doe dan gewoon dit -->
+                    <img src="<%-article.jetpack_featured_media_url%>" 
+                     width="<%=article.yoast_head_json.og_image[0].width%>"
+                     height="<%=article.yoast_head_json.og_image[0].height%>"
+                     loading="lazy"
+                     onerror="this.onerror=null; this.scr='../assets/images/placeholder.wepb'">
+                </picture>
 
 ```
 
-## Lazy Loading
-
-
-
 ## Media Queries
+
+Volgens de code afspraken heb ik `mobile first` gewerkt. Hierbij heb ik voor de `article img` media queries gebruikt. 
 
 ``` CSS
 
@@ -117,10 +122,10 @@ article img {
 
 Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhancement en heb ik volgens de vier lagen gebouwd. In deze sprint lag de focus op het maken van de pleasurable laag van deze button. Dit waren de voorgaande 3 lagen:
 
-**Laag 1 (functional)**: HTML / server-side post
-**Laag 2 (reliable)**: Styling met CSS zodat dit voldoet aan de huisstijl van Red Pers
-**Laag 3 (usable)**: POST-button heeft een client-side fetch zodat de pagina niet herladen hoeft te worden voor de feedback van de share counter. 
-**Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
+* **Laag 1 (functional)**: HTML / server-side post
+* **Laag 2 (reliable)**: Styling met CSS zodat dit voldoet aan de huisstijl van Red Pers
+* **Laag 3 (usable)**: POST-button heeft een client-side fetch zodat de pagina niet herladen hoeft te worden voor de feedback van de share counter. 
+* **Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
 
 
 ### Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
@@ -161,7 +166,7 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 
 ```
 
-### Daarna ben ik aan de slag gegaan met de styling (UI-states) van de button, zoals `:hover` `:active` en `:focus`:
+### Daarna ben ik aan de slag gegaan met de styling (UI-states) van de button, zoals :hover :active en :focus states:
 
 ``` CSS 
 
@@ -182,7 +187,7 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 
 ```
 
-### Vervolgens ben ik de client-side fetch in `JavaScript` gaan bouwen:
+### Vervolgens ben ik de client-side fetch in JS gaan bouwen:
 
 ``` JavaScript
 
@@ -265,6 +270,22 @@ btn.addEventListener('click', () => {
 
 ```
 
+### Uitleg code: 
+
+* `btn.addEventListener('click', () => { ... });`: Dit voegt een click-event listener toe aan de knop. Wanneer op de knop wordt geklikt, wordt de functie binnen de haakjes uitgevoerd.
+
+De code binnen de click-event handler roept de fire functie meerdere keren aan met verschillende parameters om verschillende confetti-effecten te creëren:
+
+* `fire(.25, {spread: 30, startVelocity: 60});`
+   * Vuur confetti met 25% van 200 deeltjes, een verspreiding van 30 graden en een start snelheid van 60.
+* `fire(.2, {spread: 60});`
+   * Vuur confetti met 20% van 200 deeltjes en een verspreiding van 60 graden.
+* `fire(.35, {spread: 100, decay: .9, scalar: 1});`
+   * Vuur confetti met 35% van 200 deeltjes, een verspreiding van 100 graden, een afname snelheid van 0.9 en een schaal van 1.
+* `fire(.1, {spread: 130, startVelocity: 30, decay: .92, scalar: 1.2});`
+   * Vuur confetti met 10% van 200 deeltjes, een verspreiding van 130 graden, een startsnelheid van 30, een afname snelheid van 0.92 en een schaal van 1.2.
+* `fire(.2, {spread: 120, startVelocity: 45});`
+   * Vuur confetti met 20% van 200 deeltjes, een verspreiding van 120 graden en een start snelheid van 45.
 
 
 
