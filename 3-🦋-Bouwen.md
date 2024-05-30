@@ -118,7 +118,7 @@ article img {
 ```
 
 
-## Share POST-button
+# Share POST-button
 
 Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhancement en heb ik volgens de vier lagen gebouwd. In deze sprint lag de focus op het maken van de pleasurable laag van deze button. Dit waren de voorgaande 3 lagen:
 
@@ -128,7 +128,7 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 * **Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
 
 
-### Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
+## Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
 
 
 ``` HTML
@@ -166,7 +166,7 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 
 ```
 
-### Daarna ben ik aan de slag gegaan met de styling (UI-states) van de button, zoals :hover :active en :focus states:
+## Daarna ben ik aan de slag gegaan met de styling (UI-states) van de button, zoals :hover :active en :focus states:
 
 ``` CSS 
 
@@ -187,7 +187,7 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 
 ```
 
-### Vervolgens ben ik de client-side fetch in JS gaan bouwen:
+## Vervolgens ben ik de client-side fetch in JS gaan bouwen:
 
 ``` JavaScript
 
@@ -231,7 +231,7 @@ form.addEventListener('submit', function(event) {
 
 ```
 
-### Tot slot heb ik voor de pleasurable laag een confetti animatie toegevoegd 🎉
+## Tot slot heb ik voor de pleasurable laag een confetti animatie toegevoegd 🎉
 
 
 ``` JavaScript
