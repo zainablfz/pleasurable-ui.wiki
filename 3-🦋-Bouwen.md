@@ -127,6 +127,13 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 * **Laag 3 (usable)**: POST-button heeft een client-side fetch zodat de pagina niet herladen hoeft te worden voor de feedback van de share counter. 
 * **Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
 
+De interactie ziet er zo uit:
+
+
+https://github.com/zainablfz/pleasurable-ui/assets/144009548/ee03a1d9-e9d3-485a-8b7b-56e27d14c77f
+
+
+
 
 ## Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
 
