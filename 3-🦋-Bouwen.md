@@ -133,6 +133,15 @@ De interactie ziet er zo uit:
 https://github.com/zainablfz/pleasurable-ui/assets/144009548/ee03a1d9-e9d3-485a-8b7b-56e27d14c77f
 
 
+***
+### Bronnen
+
+
+* [Theory of User Delight](https://www.nngroup.com/articles/theory-user-delight/)
+* [Frontend performance checklist](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+* [A designers huide to documenting accessibilty](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/)
+
+
 
 
 ## Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
