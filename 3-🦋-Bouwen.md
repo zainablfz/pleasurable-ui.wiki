@@ -290,6 +290,9 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 **Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
 
 
+### Ik ben begonnen met de HTML waarbij de button in een form zit en de aantal shares gerefereerd wordt in de partial:
+
+
 ``` HTML
 <form action="/article/<%=article.slug%>" method="post">
       <input type="hidden" name="slug" value="<%-article.slug%>" />
@@ -325,31 +328,9 @@ Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhanc
 
 ```
 
+### Daarna ben ik aan de slag gegaan met de styling (UI-states) van de button, zoals `:hover` `:active` en `:focus`:
+
 ``` CSS 
-
-button {
-  height: 44px;
-  padding: 1em;
-  /* background: var(--active-coloro-1); */
-  color: black;
-  border: var(--border-style-black);
-  transition: var(--transition-flow);
-  font-size: 1em;
-  cursor: pointer;
-}
-
-.share-button {
-  margin: auto;
-  padding: 1rem 2rem;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  margin-top: 2em;
-}
-
-.share-button svg {
-  padding-right: 0.5em;
-}
 
 .share-button:active {
   scale: 0.8;
@@ -362,59 +343,13 @@ button {
   /* font-weight: bold; */
 }
 
-a,
-button, {
-  cursor: pointer;
-}
-
-form {
-  display: flex;
-  align-items: center;
+.share-button:focus {
+  border: var(--primary-color-1);
 }
 
 ```
 
-
-***
-### Confetti animatie 🎉
-
-``` JavaScript
-
-const btn = document.querySelector('.share-button');
-
-function fire (ratio, opt) {
-    confetti(Object.assign({}, opt, {
-        origin: {y: .6},
-        particleCount: Math.floor(200 * ratio)
-    }));
-}
-
-btn.addEventListener('click', () => {
-    fire(.25, {
-        spread: 30,
-        startVelocity: 60
-      });
-    fire(.2, {spread: 60});
-    fire(.35, {
-        spread: 100,
-        decay: .9,
-        scalar: 1
-      });
-      fire(.1, {
-        spread: 130,
-        startVelocity: 30,
-        decay: .92,
-        scalar: 1.2
-      });
-      fire (.2, {
-        spread: 120,
-        startVelocity: 45
-      });
-    });
-
-```
-
-### Client-side fetch
+### Vervolgens ben ik de client-side fetch in `JavaScript` gaan bouwen:
 
 ``` JavaScript
 
@@ -455,6 +390,45 @@ form.addEventListener('submit', function(event) {
         shares.innerHTML = newSharesContent;
     });
 });
+
+```
+
+### Tot slot heb ik voor de pleasurable laag een confetti animatie toegevoegd 🎉
+
+
+``` JavaScript
+
+const btn = document.querySelector('.share-button');
+
+function fire (ratio, opt) {
+    confetti(Object.assign({}, opt, {
+        origin: {y: .6},
+        particleCount: Math.floor(200 * ratio)
+    }));
+}
+
+btn.addEventListener('click', () => {
+    fire(.25, {
+        spread: 30,
+        startVelocity: 60
+      });
+    fire(.2, {spread: 60});
+    fire(.35, {
+        spread: 100,
+        decay: .9,
+        scalar: 1
+      });
+      fire(.1, {
+        spread: 130,
+        startVelocity: 30,
+        decay: .92,
+        scalar: 1.2
+      });
+      fire (.2, {
+        spread: 120,
+        startVelocity: 45
+      });
+    });
 
 ```
 
