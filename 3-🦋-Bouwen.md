@@ -68,7 +68,51 @@ header {
 
 ***
 
-## Detailpagina
+# Detailpagina
+
+## Responsive Images
+
+``` HTML
+      <picture>
+        <img
+          src="<%-article.jetpack_featured_media_url%>"
+          alt="artikel afbeelding"
+          width="<%=article.yoast_head_json.og_image[0].width%>"
+          height="<%=article.yoast_head_json.og_image[0].height%>"
+        />
+      </picture>
+
+```
+
+## Lazy Loading
+
+
+
+## Media Queries
+
+``` CSS
+
+article img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  @media (min-width: 820px) {
+    padding-top: 2em;
+    border-radius: 0.5rem;
+  }
+
+  @media (min-width: 1064px) {
+    padding-top: 2em;
+    border-radius: 0.5rem;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+```
+
+
 
 ``` HTML 
 
@@ -237,6 +281,13 @@ article h1 {
 
 
 ## Share POST-button
+
+Voor de share POST-button heb ik gewerkt volgens het principe Progressive Enhancement en heb ik volgens de vier lagen gebouwd. In deze sprint lag de focus op het maken van de pleasurable laag van deze button. Dit waren de voorgaande 3 lagen:
+
+**Laag 1 (functional)**: HTML / server-side post
+**Laag 2 (reliable)**: Styling met CSS zodat dit voldoet aan de huisstijl van Red Pers
+**Laag 3 (usable)**: POST-button heeft een client-side fetch zodat de pagina niet herladen hoeft te worden voor de feedback van de share counter. 
+**Laag 4 (pleasurable)**: Een confetti animatie wanneer er op deze button geklikt wordt. 
 
 
 ``` HTML
