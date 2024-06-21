@@ -30,6 +30,11 @@ Dit doen wij op dinsdag en donderdag (of eventueel in de avonden) via teams en o
 
 ***
 
+# Team Canvas
+Sammy, Sascha en ik hebben aan het begin van het project een team canvas gemaakt, zodat wij van elkaar op de hoogte zijn wat onze sterkte- en zwaktepunten zijn, wat onze doelen zijn, etc. 
+
+<img width="940" alt="Scherm­afbeelding 2024-06-21 om 13 06 34" src="https://github.com/zainablfz/pleasurable-ui/assets/144009548/828eac4a-a45b-40dc-8dad-214aac31f5eb">
+
 
 
 ### Bronnen 
